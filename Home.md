@@ -1,5 +1,6 @@
 Welcome to the netty-study wiki!
 # 第6章 客户端与服务端的双向通信
+https://github.com/dl810672731/netty-study/tree/chapter6
 step1:启动服务端
 ![image](https://user-images.githubusercontent.com/29948495/191036073-a2998d9c-2b90-419f-b454-8290ba410926.png)
 step2:启动客户端
