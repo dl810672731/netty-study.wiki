@@ -6,3 +6,7 @@ step1:启动服务端
 step2:启动客户端
 ![image](https://user-images.githubusercontent.com/29948495/191036562-550f56e9-d6e6-4084-8a19-f1083e86b678.png)
 ![image](https://user-images.githubusercontent.com/29948495/191036888-ecfab588-69fd-4f48-898a-8e331cacb8b6.png)
+
+# 第7章 数据载体 ByteBuf 的介绍
+![image](https://user-images.githubusercontent.com/29948495/191480662-ff4b1a7b-24b1-4828-b13a-cb4747637acb.png)
+
